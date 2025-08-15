@@ -39,6 +39,7 @@ public static void main(String[] args) {
     }
 
     // Step 3: Print updated matrix
+    System.out.println(" Printing the matrix.");
     for (int i = 0; i < m; i++) {
         for (int j = 0; j < n; j++) {
             System.out.print(matrix[i][j] + " ");
