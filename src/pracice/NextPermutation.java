@@ -1,6 +1,8 @@
 package pracice;
 import java.util.Arrays;
-
+// ** Approach ** 
+// Isme kya h ki Array ko sabse pehle hmlog right se traverse karte hn .Checking if(arr[i-1]<arr[i]) .If it is then we swap the elements 
+// with arr[-1] and next greater element than arr[i-1] in the right .After that we reverse the elements after i.
 public class NextPermutation {
 
     public void nextPermutation(int[] A) {
